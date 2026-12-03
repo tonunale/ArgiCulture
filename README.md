@@ -29,10 +29,3 @@ npm run build
 
 Copy everything inside `dist/` into your GitHub Pages repo under folder `10/`.  
 Also copy `dist/index.html` to `10/404.html` so deep links work on GitHub Pages.
-
-## Submission notes
-
-1. Push this React source repo (exclude `node_modules`).
-2. Host the `dist` build under `https://tonunale.github.io/10/`.
-3. Keep the portfolio root `index.html` link to Project 6 (already added in the local `EDDIE/index.html` as `10/index.html`).
-4. Blackboard comments: GitHub.io URL + React source repo URL.
